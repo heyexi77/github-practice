@@ -1,3 +1,5 @@
 __pycache__/
 *.pyc
 students.db
+app.db
+smoke.db
